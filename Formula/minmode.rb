@@ -12,20 +12,20 @@
 class Minmode < Formula
   desc "Artifact-first orchestrator runtime for AI-assisted software work"
   homepage "https://github.com/expertly-simple/minmode"
-  version "0.1.0-alpha.17"
+  version "0.1.0-alpha.18"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://minmode.dev/dl/v0.1.0-alpha.17/minmode-aarch64-apple-darwin"
-      sha256 "ca7cf600f0f3ad53fee49edf394b07bad09ba52ec4fade3e8f9c4f19363de16c"
+      url "https://minmode.dev/dl/v0.1.0-alpha.18/minmode-aarch64-apple-darwin"
+      sha256 "317cce3b8fa45e8b4dd198b4a5a6d165d08bbaa57303fe963bf2ba09ecbf52cc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://minmode.dev/dl/v0.1.0-alpha.17/minmode-x86_64-unknown-linux-gnu"
-      sha256 "597c3bf2cc0a1c0124db2048a458ee8d35dfcb590b33a3a410fa231c9653fd47"
+      url "https://minmode.dev/dl/v0.1.0-alpha.18/minmode-x86_64-unknown-linux-gnu"
+      sha256 "83e4f7b072af6ea14f69bb2dccf71805570287bbd6b340c5cf440e2c1ff9564e"
     end
   end
 
@@ -36,6 +36,6 @@ class Minmode < Formula
   end
 
   test do
-    assert_match "0.1.0-alpha.17", shell_output("#{bin}/minmode --version")
+    assert_match "0.1.0-alpha.18", shell_output("#{bin}/minmode --version")
   end
 end
